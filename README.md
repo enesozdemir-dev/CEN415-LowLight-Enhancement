@@ -35,7 +35,7 @@ Figures: `figures/`.
 |---|---|---|---|
 | HE_RGB | Histogram equalization per R, G, B channel (color-shift baseline) | W1, W2 | `methods/enh_he_rgb.m` |
 | HE | Histogram equalization on the HSV V channel | W1, W2 | `methods/enh_he.m` |
-| CLAHE | Contrast-limited adaptive HE on the L*a*b* L channel | W1, W2 | `methods/enh_clahe.m` |
+| CLAHE | Contrast-limited adaptive HE on the L channel of CIE Lab | W1, W2 | `methods/enh_clahe.m` |
 | Gamma | Power-law transform s = r^0.4 | W2 | `methods/enh_gamma.m` |
 | MSR | Multi-Scale Retinex (Gaussian illumination estimate) | W3 | `methods/enh_msr.m` |
 | Homomorphic | Log + frequency-domain high-emphasis filter | W4 | `methods/enh_homomorphic.m` |
