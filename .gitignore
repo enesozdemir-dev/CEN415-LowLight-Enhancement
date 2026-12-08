@@ -1,0 +1,16 @@
+# Python environment and third-party downloads (see README, step 3)
+retinexformer/.venv/
+retinexformer/third_party/
+retinexformer/weights/
+__pycache__/
+
+# Datasets are not redistributed (see README, step 2)
+data/
+
+# Generated images (tables and figures are kept)
+results/*/
+results_unpaired/*/
+slides_assets/
+
+# MATLAB autosave
+*.asv
